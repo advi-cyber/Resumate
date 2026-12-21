@@ -1,0 +1,325 @@
+/* Live Resume Preview Paper & Four Distinct Professional Templates */
+
+.resume-paper {
+  background: #ffffff;
+  color: #111827;
+  width: 100%;
+  min-height: 760px;
+  padding: 36px 40px;
+  border: 1px solid #e2e8f0;
+  box-shadow: var(--shadow-md);
+  border-radius: 6px;
+  font-size: 11px;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+
+.resume-paper h1,
+.resume-paper h2,
+.resume-paper h3 {
+  letter-spacing: normal;
+  color: #0f172a;
+}
+
+.rv-section {
+  margin-top: 14px;
+}
+
+.rv-section-title {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+  padding-bottom: 3px;
+}
+
+.rv-entry {
+  margin-bottom: 9px;
+}
+
+.rv-entry:last-child {
+  margin-bottom: 0;
+}
+
+.rv-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.rv-entry-title {
+  font-weight: 700;
+  font-size: 11.2px;
+  color: #0f172a;
+}
+
+.rv-entry-sub {
+  font-size: 10.5px;
+  color: #334155;
+}
+
+.rv-entry-date {
+  font-size: 10px;
+  color: #475569;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.rv-bullets {
+  margin: 3px 0 0;
+  padding-left: 16px;
+}
+
+.rv-bullets li {
+  margin-bottom: 2px;
+  color: #1f2937;
+}
+
+.rv-contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 10px;
+  color: #334155;
+  margin-top: 5px;
+}
+
+.rv-skill-line {
+  margin-bottom: 3px;
+  font-size: 10.6px;
+}
+
+.rv-skill-cat {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.rv-summary {
+  color: #1f2937;
+  font-size: 10.7px;
+  line-height: 1.5;
+}
+
+.rv-empty-hint {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+/* Template 1: Classic Professional (Single-column ATS-friendly, serif hierarchy) */
+.tpl-classic-professional {
+  font-family: var(--font-serif);
+}
+
+.tpl-classic-professional .rv-header {
+  text-align: center;
+  border-bottom: 1.5px solid #0f172a;
+  padding-bottom: 10px;
+  margin-bottom: 4px;
+}
+
+.tpl-classic-professional .rv-name {
+  font-size: 21px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: 0.01em;
+}
+
+.tpl-classic-professional .rv-headline {
+  font-size: 11px;
+  color: #334155;
+  margin-top: 2px;
+}
+
+.tpl-classic-professional .rv-contact-row {
+  justify-content: center;
+}
+
+.tpl-classic-professional .rv-section-title {
+  border-bottom: 1px solid #94a3b8;
+  color: #0f172a;
+  font-family: var(--font-serif);
+}
+
+/* Template 2: Modern Developer (Clean sans-serif, navy top accent & subtle blue markers) */
+.tpl-modern-developer {
+  font-family: var(--font-sans);
+  padding-top: 0;
+  overflow: hidden;
+}
+
+.tpl-modern-developer .rv-header {
+  margin: 0 -40px 6px;
+  padding: 24px 40px 18px;
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.tpl-modern-developer .rv-name {
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.tpl-modern-developer .rv-headline {
+  font-size: 11px;
+  color: #cbd5e1;
+  margin-top: 2px;
+}
+
+.tpl-modern-developer .rv-contact-row {
+  color: #e2e8f0;
+  margin-top: 8px;
+}
+
+.tpl-modern-developer .rv-section-title {
+  color: #1d4ed8;
+  border-bottom: 1.5px solid #dbeafe;
+  letter-spacing: 0.1em;
+}
+
+.tpl-modern-developer .rv-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 3px;
+}
+
+.tpl-modern-developer .rv-tag {
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 9.5px;
+  font-weight: 500;
+}
+
+/* Template 3: Minimal Graduate (Airy whitespace, clean slate sans-serif) */
+.tpl-minimal-graduate {
+  font-family: var(--font-sans);
+}
+
+.tpl-minimal-graduate .rv-header {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tpl-minimal-graduate .rv-name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.tpl-minimal-graduate .rv-headline {
+  font-size: 11.2px;
+  color: #2563eb;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.tpl-minimal-graduate .rv-section {
+  margin-top: 16px;
+}
+
+.tpl-minimal-graduate .rv-section-title {
+  color: #475569;
+  font-size: 9.8px;
+  letter-spacing: 0.12em;
+  border-bottom: none;
+  margin-bottom: 5px;
+}
+
+/* Template 4: Technical Professional (High-signal structured dividers, left accent bar) */
+.tpl-technical-professional {
+  font-family: var(--font-sans);
+}
+
+.tpl-technical-professional .rv-header {
+  border-left: 4px solid #1e3a5f;
+  padding-left: 14px;
+  margin-bottom: 8px;
+}
+
+.tpl-technical-professional .rv-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.tpl-technical-professional .rv-headline {
+  font-size: 10.8px;
+  font-weight: 600;
+  color: #1e3a5f;
+  margin-top: 2px;
+}
+
+.tpl-technical-professional .rv-section {
+  margin-top: 12px;
+}
+
+.tpl-technical-professional .rv-section-title {
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 3px 8px;
+  border-left: 3px solid #2563eb;
+  font-size: 10px;
+  margin-bottom: 7px;
+}
+
+.tpl-technical-professional .rv-entry-title {
+  color: #1e3a5f;
+}
+
+/* Compact mini preview mode for Landing Page & Template Selector */
+.resume-paper-mini {
+  min-height: 220px;
+  padding: 16px 18px;
+  font-size: 7.5px;
+  line-height: 1.38;
+  pointer-events: none;
+  user-select: none;
+}
+
+.resume-paper-mini.tpl-modern-developer {
+  padding-top: 0;
+}
+
+.resume-paper-mini.tpl-modern-developer .rv-header {
+  margin: 0 -18px 4px;
+  padding: 12px 18px 10px;
+}
+
+.resume-paper-mini .rv-name {
+  font-size: 11px !important;
+}
+
+.resume-paper-mini .rv-headline,
+.resume-paper-mini .rv-contact-row {
+  font-size: 6.5px !important;
+}
+
+.resume-paper-mini .rv-section {
+  margin-top: 7px;
+}
+
+.resume-paper-mini .rv-section-title {
+  font-size: 6.5px !important;
+  margin-bottom: 3px;
+}
+
+.resume-paper-mini .rv-entry-title {
+  font-size: 7px !important;
+}
+
+.resume-paper-mini .rv-entry-sub,
+.resume-paper-mini .rv-entry-date,
+.resume-paper-mini .rv-summary,
+.resume-paper-mini .rv-bullets li,
+.resume-paper-mini .rv-skill-line {
+  font-size: 6.4px !important;
+}
