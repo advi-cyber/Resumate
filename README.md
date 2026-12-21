@@ -1,3 +1,23 @@
+<div align="center">
+
+# Resumate
+
+### Your Career. Your Story. Your Best Resume.
+
+A full-stack resume builder with ATS analysis, resume management, PDF export, and writing assistance.
+
+[**🚀 Live Demo**](https://resumateapp.vercel.app) ·
+[**📂 GitHub Repository**](https://github.com/advi-cyber/Resumate) ·
+[**⚡ Backend Health**](https://resumate-backend-2nxq.onrender.com/api/health)
+
+![React](https://img.shields.io/badge/React-Frontend-blue)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-green)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-brightgreen)
+![Deployment](https://img.shields.io/badge/Deployment-Live-success)
+
+</div>
+
+---
 # Resumate
 
 > **"Your Career. Your Story. Your Best Resume."**
