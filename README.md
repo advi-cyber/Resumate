@@ -322,3 +322,14 @@ npm run build         # Vite production build
 - Drag-and-drop section reordering.
 - Export to `.docx` format alongside vector PDF.
 - Cover letter drafting assistant grounded strictly in resume + job description details.
+ 
+---
+
+## 👨‍💻 Developer
+
+**Advaita Praveen Kumar Parikkal**
+
+Creator and developer of **Resumate**.
+
+- GitHub: [@advi-cyber](https://github.com/advi-cyber)
+- Live Application: [Resumate](https://resumateapp.vercel.app)
