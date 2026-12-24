@@ -333,3 +333,10 @@ Creator and developer of **Resumate**.
 
 - GitHub: [@advi-cyber](https://github.com/advi-cyber)
 - Live Application: [Resumate](https://resumateapp.vercel.app)
+  
+Copyright © 2026 Advaita Praveen Kumar Parikkal.
+All rights reserved.
+
+No permission is granted to copy, modify,
+distribute, or commercially use this project
+without prior written permission.
