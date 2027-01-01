@@ -48,6 +48,7 @@ Resumate is a full-stack SaaS-style resume builder, transparent ATS compatibilit
 18. [Screenshots](#18-screenshots)
 19. [Known Limitations](#19-known-limitations)
 20. [Future Enhancements](#20-future-enhancements)
+21. [Related AI Agent Skill](#21-related-ai-agent-skill)
 
 ---
 
@@ -322,7 +323,23 @@ npm run build         # Vite production build
 - Drag-and-drop section reordering.
 - Export to `.docx` format alongside vector PDF.
 - Cover letter drafting assistant grounded strictly in resume + job description details.
- 
+
+ ## 21. Related AI Agent Skill
+
+### Resumate ATS Checker
+
+I also published **Resumate ATS Checker**, an AI agent skill on Agensi, designed to help job seekers review and improve their resumes.
+
+**What it helps with:**
+- Identify missing keywords and skills.
+- Review resume formatting issues.
+- Compare experience against job requirements.
+- Suggest clearer resume bullet points without inventing achievements.
+- Generate practice interview questions based on the resume and target role.
+
+**Try the skill:** [Resumate ATS Checker on Agensi](https://www.agensi.io/skills/resumate-ats-checker)
+
+**Note:** This is a separately published AI agent skill, not a built-in feature of the Resumate web application.
 ---
 
 ## 👨‍💻 Developer
